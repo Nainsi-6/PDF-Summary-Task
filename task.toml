@@ -1,0 +1,5 @@
+domain = "file-manipulation"
+tool = "python"
+task_type = "parse-and-extract"
+difficulty = "medium"
+language = "python"

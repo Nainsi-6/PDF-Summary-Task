@@ -1,0 +1,26 @@
+{
+  "total_words": 43,
+  "unique_words": 31,
+  "top_5_words": [
+    {
+      "word": "customer",
+      "count": 4
+    },
+    {
+      "word": "feedback",
+      "count": 4
+    },
+    {
+      "word": "product",
+      "count": 3
+    },
+    {
+      "word": "quality",
+      "count": 3
+    },
+    {
+      "word": "received",
+      "count": 2
+    }
+  ]
+}
